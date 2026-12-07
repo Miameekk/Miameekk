@@ -12,7 +12,6 @@
 <img src="https://img.shields.io/badge/%F0%9F%91%91%20Dyktator-Danon%20Company%20sp.%20z%20o.o.-0f0c29?style=for-the-badge&labelColor=8b5cf6"/>
 
 <a href="https://miiamek.pl"><img src="https://img.shields.io/badge/portfolio-miiamek.pl-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="mailto:damianbukowiec40@gmail.com"><img src="https://img.shields.io/badge/mail-napisz-302b63?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=miameekk&color=8b5cf6&style=for-the-badge&label=odwiedziny"/>
 
 </div>
