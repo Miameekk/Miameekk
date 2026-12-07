@@ -61,9 +61,10 @@ public sealed class Miameekk : Developer
 ```bash
 miameekk@server:~$ cat teraz.txt
 👑  rządzę żelazną ręką w Danon Company sp. z o.o.
-🎄  kończę "Steal a Present" przed świętami
 🛒  koduję sklep w Next.js (najpierw front, potem backend)
-❄️  rozwijam "Snow Heist" z kumplem
+🌐  stawiam nowe portfolio
+🤖  Marian dalej siedzi w swoim świecie. Na razie nic nie podejrzewa
+🔒  reszta: dane poufne
 🗄️  ogarniam SQL — JOIN-y już mnie nie straszą
 ☕  kawa: tak
 ```
@@ -75,24 +76,24 @@ miameekk@server:~$ cat teraz.txt
 
 | | Projekt | Opis | Stack | Status |
 |:-:|:--|:--|:--|:-:|
-| 🎁 | **Steal a Present** | Świąteczna gra na Robloxa w stylu „Steal a…”: kradnij prezenty, uciekaj | `Lua` `Roblox` | 🚧 |
-| ❄️ | **Snow Heist** | Zimowy symulator Yeti, który kradnie śnieg | `Lua` `Roblox` `Blender` | 🚧 |
 | 🛒 | **Sklep** | Sklep internetowy na własnym serwerze | `Next.js` `Tailwind` `Caddy` | 🚧 |
-| 🌐 | **[miiamek.pl](https://miiamek.pl)** | Moje portfolio | `Next.js` `Tailwind` | ✅ |
+| 🌐 | **Nowe portfolio** | Nowa odsłona [miiamek.pl](https://miiamek.pl) | `Next.js` `Tailwind` | 🚧 |
+| 🤖 | **Świat Mariana** | Marian to postać AI zamknięta w wirtualnym świecie. Nie wie, że jest w symulacji. Jeszcze. | `AI` `???` | 🧪 |
+| 🔒 | **████████** | `[DANE POUFNE]` | `[REDACTED]` | 🔒 |
+| 🔒 | **██████ ███** | `[DANE POUFNE]` | `[REDACTED]` | 🔒 |
 
 </div>
 
 <details>
-<summary><b>🎮 kliknij, żeby wejść w tryb gamedev</b></summary>
+<summary><b>🔒 ŚCIŚLE TAJNE — nie klikać</b></summary>
 <br/>
 
-```lua
--- Steal a Present 🎁
-local Players = game:GetService("Players")
+```diff
+miameekk@server:~$ cat ./projekty/tajne/*
 
-Players.PlayerAdded:Connect(function(player)
-    print(player.Name .. " wbija na serwer. Pilnuj prezentów 👀")
-end)
+- ACCESS DENIED
+- Brak uprawnień. Incydent został zgłoszony do Dyktatora.
++ Danon Company sp. z o.o. dziękuje za ciekawość 👑
 ```
 
 </details>
